@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Bank</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div id="login-container">
+        <h2>Login to Gemini Bank</h2>
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <div id="dashboard-container" style="display: none;">
+        <header>
+            <h1>Gemini Bank</h1>
+            <button id="logout-btn">Logout</button>
+        </header>
+        <main>
+            <section id="account-summary">
+                <h3>Account Summary</h3>
+                <p><strong>Balance:</strong> <span id="balance"></span></p>
+            </section>
+            <section id="actions">
+                <h3>Actions</h3>
+                <div id="action-forms">
+                    <form id="deposit-form">
+                        <h4>Deposit</h4>
+                        <input type="number" id="deposit-amount" placeholder="Amount" required>
+                        <button type="submit">Deposit</button>
+                    </form>
+                    <form id="withdraw-form">
+                        <h4>Withdraw</h4>
+                        <input type="number" id="withdraw-amount" placeholder="Amount" required>
+                        <button type="submit">Withdraw</button>
+                    </form>
+                    <form id="transfer-form">
+                        <h4>Transfer</h4>
+                        <input type="text" id="recipient" placeholder="Recipient" required>
+                        <input type="number" id="transfer-amount" placeholder="Amount" required>
+                        <button type="submit">Transfer</button>
+                    </form>
+                </div>
+            </section>
+            <section id="transaction-history">
+                <h3>Transaction History</h3>
+                <ul id="history-list"></ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
